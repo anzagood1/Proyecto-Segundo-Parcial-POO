@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ProyectoParcial2POO</string>
+    <string name="Estrenos">Proximos Estrenos</string>
+    <string name="Btn_Orden">Ordenar por Nombre</string>
+    <string name="Btn_Sal">Salir</string>
+    <string name="iniciarSesion">Iniciar Sesion</string>
+    <string name="estrenosprox">Proximos Estrenos</string>
+    <string name="user">Usuario:</string>
+    <string name="pass">Contraseña:</string>
+    <string name="btniniciar">Iniciar sesión</string>
+    <string name="Peliculas">Peliculas</string>
+    <string name="elija">Elija su función</string>
+    <string name="fecha">Fecha:</string>
+    <string name="horarios">Horarios:</string>
+    <string name="entradas">Cantidad de entradas:</string>
+    <string name="btncontinuar">Continuar</string>
+    <string name="btncancelar">Cancelar</string>
+    <string name="funciondet">Detalles de Funcion </string>
+    <string name="pagodet">Detalles de Pago </string>
+    <string name="nombre">Nombre</string>
+    <string name="tarjetanum">Numero de tarjeta </string>
+    <string name="CVV">CVV </string>
+    <string name="Mastercard">Mastercard </string>
+    <string name="Visa">Visa </string>
+    <string name="Pagar">Pagar </string>
+    <string name="AceptoTer">Acepto los términos y condiciones"</string>
+</resources>
